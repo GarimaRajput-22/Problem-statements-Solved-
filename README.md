@@ -1,5 +1,5 @@
 # EV Charging Analysis Dashboard (2024-2026)
-
+![Dashboard](ev_charging_Dashboard.png)
 ## Overview
 An Excel dashboard that analyses electric vehicle charging activity across 8 Indian cities. It tracks revenue, energy consumption, charging sessions, customer ratings, vehicle usage and station types.
 
